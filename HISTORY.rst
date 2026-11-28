@@ -6,6 +6,7 @@ Changelog
 ------------
 
 * Conflict probe alpha. [Luis Alejandro Martínez Faneyth]
+* Conflict probe beta. [Luis Alejandro Martínez Faneyth]
 
 Other
 ~~~~~~~~~~~~
