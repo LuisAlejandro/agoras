@@ -5,6 +5,7 @@ Changelog
 3.0.1 (2026-11-17)
 ------------
 
+* Conflict probe alpha. [Luis Alejandro Martínez Faneyth]
 * Conflict probe beta. [Luis Alejandro Martínez Faneyth]
 
 Other
