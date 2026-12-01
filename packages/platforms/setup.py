@@ -42,7 +42,7 @@ setup(
         'google-api-python-client==2.200.0',
         'google-auth==2.58.0',
         'google-auth-httplib2==0.4.2',
-        'authlib==1.9.1',
+        'authlib==1.9.8',
         'cryptography>=50.0.1',
         'python-telegram-bot>=22.8',
     ],
