@@ -43,7 +43,7 @@ setup(
         'google-auth==2.58.0',
         'google-auth-httplib2==0.4.2',
         'authlib==1.9.1',
-        'cryptography>=50.0.1',
+        'cryptography>=50.0.2',
         'python-telegram-bot>=22.8',
     ],
 
