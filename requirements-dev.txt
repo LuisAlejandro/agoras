@@ -20,7 +20,7 @@ setuptools==84.1.0
 wheel==0.48.0
 
 # Testing Orchestration
-tox==4.60.0
+tox==4.67.13
 
 # Documentation (9.1.0 requires Python >=3.12; pin older sphinx on matrix runners)
 sphinx==9.1.0; python_version >= '3.12'
