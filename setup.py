@@ -74,7 +74,7 @@ setup(
         'discord.py==2.7.1',
         'google-api-python-client==2.202.0',
         'google-auth-httplib2==0.4.2',
-        'authlib==1.9.1',
+        'authlib==1.9.8',
         'cryptography>=50.0.2',
         'python-telegram-bot>=22.8',
         # From agoras
