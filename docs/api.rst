@@ -2,6 +2,11 @@
 Internal API
 ============
 
+.. important::
+
+   Installation, CLI usage, credentials, and platform guides are published at
+   https://agoras.dev/docs/.
+
 This section documents the internal API of the Agoras package, organized by subpackages and modules.
 
 agoras package
