@@ -22,8 +22,7 @@ import functools
 import sys
 
 MIGRATION_POINTER = (
-    "Use `agoras <platform> ...` instead - see the migration guide for the mapping: "
-    "https://agoras.dev/docs/migration/"
+    "Use `agoras <platform> ...` instead - see the migration guide for the mapping: https://agoras.dev/docs/migration/"
 )
 
 REMOVED_MESSAGE = "`agoras publish` was removed in Agoras 3.0. " + MIGRATION_POINTER
