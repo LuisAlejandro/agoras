@@ -85,11 +85,12 @@ source_suffix = ".rst"
 # The encoding of source files.
 # source_encoding = 'utf-8-sig'
 
-# The master toctree document.
-master_doc = "contents"
+# The master toctree document. index.rst serves /en/latest/ and links directly
+# to api.rst so both /en/latest/ and /en/latest/api.html resolve cleanly.
+master_doc = "index"
 
 # General information about the project.
-project = "agoras"
+project = "Agoras API Reference"
 copyright = "2022-2026, Agoras Developers"
 
 # The version info for the project you're documenting, acts as replacement
@@ -113,7 +114,36 @@ release = __version__
 
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
-exclude_patterns = ["_build"]
+#
+# User-facing guides stay on disk until cutover (issue 819). Exclude them so
+# this build reads only api.rst and api/*.rst and does not warn about
+# documents that are no longer in the toctree.
+exclude_patterns = [
+    "_build",
+    "authors.rst",
+    "content-files.rst",
+    "contents.rst",
+    "contributing.rst",
+    "discord.rst",
+    "facebook.rst",
+    "history.rst",
+    "instagram.rst",
+    "installation.rst",
+    "linkedin.rst",
+    "maintainer.rst",
+    "rss.rst",
+    "telegram.rst",
+    "threads.rst",
+    "tiktok.rst",
+    "usage.rst",
+    "whatsapp.rst",
+    "x.rst",
+    "youtube.rst",
+    "credentials/**",
+    "migration/**",
+    # docs/reference/*.rst are CLI parameter guides, not the API reference.
+    "reference/**",
+]
 
 # The reST default role (used for this markup: `text`) to use for all
 # documents.
@@ -163,6 +193,9 @@ html_theme_options = {
     "show_powered_by": False,
     "head_font_family": "Roboto, sans-serif",
     "font_family": "Roboto, sans-serif",
+    "extra_nav_links": {
+        "User documentation": "https://agoras.dev/docs/",
+    },
 }
 
 html_sidebars = {
@@ -178,7 +211,11 @@ html_theme_path = [alabaster.get_path()]
 
 # The name for this set of Sphinx documents.  If None, it defaults to
 # "<project> v<release> documentation".
-# html_title = None
+html_title = "Agoras API Reference"
+
+# Canonical base URL for the API reference. Trailing slash is required so
+# Sphinx joins page paths under /en/latest/ rather than replacing that segment.
+html_baseurl = "https://reference.agoras.dev/en/latest/"
 
 # A shorter title for the navigation bar.  Default is the same as
 # html_title.
@@ -213,14 +250,6 @@ html_css_files = [
 
 # Custom sidebar templates, maps document names to template names.
 # html_sidebars = {}
-
-# Additional templates that should be rendered to pages, maps page names
-# to template names.
-#
-# The homepage is a standalone landing page rather than a documentation page:
-# it lives in _templates/landing.html and does not extend the alabaster
-# layout. The docs hub moved to contents.rst (master_doc above).
-html_additional_pages = {"index": "landing.html"}
 
 # If false, no module index is generated.
 # html_domain_indices = True
@@ -269,7 +298,7 @@ latex_elements = {
 # (source start file, target name, title, author, documentclass
 # [howto/manual]).
 latex_documents = [
-    ("index", "agoras.tex", "Agoras Documentation", "Luis Alejandro Martínez Faneyth", "manual"),
+    ("index", "agoras.tex", "Agoras API Reference", "Luis Alejandro Martínez Faneyth", "manual"),
 ]
 
 # The name of an image file (relative to this directory) to place at
@@ -297,7 +326,7 @@ latex_documents = [
 
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
-man_pages = [("index", "agoras", "Agoras Documentation", ["Luis Alejandro Martínez Faneyth"], 1)]
+man_pages = [("index", "agoras", "Agoras API Reference", ["Luis Alejandro Martínez Faneyth"], 1)]
 
 # If true, show URL addresses after external links.
 # man_show_urls = False
@@ -312,7 +341,7 @@ texinfo_documents = [
     (
         "index",
         "agoras",
-        "Agoras Documentation",
+        "Agoras API Reference",
         "Luis Alejandro Martínez Faneyth",
         "agoras",
         __description__,

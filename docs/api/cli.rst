@@ -24,7 +24,7 @@ The CLI is installed as a console script entry point:
 
    agoras [options] <command> [options]
 
-See :doc:`usage` for detailed usage examples.
+See the `usage guide <https://agoras.dev/docs/usage/>`_ for detailed usage examples.
 
 agoras.cli package
 -------------------
