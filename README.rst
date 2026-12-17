@@ -29,8 +29,8 @@
    :alt: Contributor License Agreement
 
 .. image:: https://readthedocs.org/projects/agoras/badge/?version=latest
-   :target: https://readthedocs.org/projects/agoras/?badge=latest
-   :alt: Read The Docs
+   :target: https://reference.agoras.dev
+   :alt: API Reference (Read the Docs)
 
 .. image:: https://img.shields.io/discord/1556678684063301682.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2
    :target: https://discord.gg/4UCXWhYEhR
@@ -40,8 +40,10 @@
 |
 
 .. _GitHub actions: https://github.com/LuisAlejandro/agoras-actions
-.. _full documentation: https://agoras.dev
-.. _migration guide: https://agoras.dev/en/latest/migration.html
+.. _full documentation: https://agoras.dev/docs/
+.. _API reference: https://reference.agoras.dev
+.. _changelog: https://agoras.dev/changelog/
+.. _migration guide: https://agoras.dev/docs/migration/
 
 Current version: 3.0.1
 
@@ -57,7 +59,9 @@ popular social networks (X (formerly Twitter), Facebook, Instagram, LinkedIn, Di
 This repository stores the application. There's also `GitHub actions`_
 that you can incorporate into your workflows.
 
-For more information, please read the `full documentation`_.
+For more information, please read the `full documentation`_. For the internal
+Python API reference, see the `API reference`_; for release notes, see the
+`changelog`_.
 
 Architecture
 ============
@@ -212,17 +216,17 @@ Run scheduled posts from Google Sheets::
 Examples of usage
 ~~~~~~~~~~~~~~~~~
 
-.. _Using Agoras with X: https://agoras.dev/en/latest/x.html
-.. _Using Agoras with Facebook: https://agoras.dev/en/latest/facebook.html
-.. _Using Agoras with Instagram: https://agoras.dev/en/latest/instagram.html
-.. _Using Agoras with LinkedIn: https://agoras.dev/en/latest/linkedin.html
-.. _Using Agoras with Discord: https://agoras.dev/en/latest/discord.html
-.. _Using Agoras with YouTube: https://agoras.dev/en/latest/youtube.html
-.. _Using Agoras with TikTok: https://agoras.dev/en/latest/tiktok.html
-.. _Using Agoras with Threads: https://agoras.dev/en/latest/threads.html
-.. _Using Agoras with Telegram: https://agoras.dev/en/latest/telegram.html
-.. _Using Agoras with WhatsApp: https://agoras.dev/en/latest/whatsapp.html
-.. _Migration Guide: https://agoras.dev/en/latest/migration.html
+.. _Using Agoras with X: https://agoras.dev/docs/x/
+.. _Using Agoras with Facebook: https://agoras.dev/docs/facebook/
+.. _Using Agoras with Instagram: https://agoras.dev/docs/instagram/
+.. _Using Agoras with LinkedIn: https://agoras.dev/docs/linkedin/
+.. _Using Agoras with Discord: https://agoras.dev/docs/discord/
+.. _Using Agoras with YouTube: https://agoras.dev/docs/youtube/
+.. _Using Agoras with TikTok: https://agoras.dev/docs/tiktok/
+.. _Using Agoras with Threads: https://agoras.dev/docs/threads/
+.. _Using Agoras with Telegram: https://agoras.dev/docs/telegram/
+.. _Using Agoras with WhatsApp: https://agoras.dev/docs/whatsapp/
+.. _Migration Guide: https://agoras.dev/docs/migration/
 
 - `Using Agoras with X`_
 - `Using Agoras with Facebook`_
@@ -240,17 +244,17 @@ Examples of usage
 Credentials
 ~~~~~~~~~~~
 
-.. _How to get credentials for X: https://agoras.dev/en/latest/credentials/x.html
-.. _How to get credentials for Facebook: https://agoras.dev/en/latest/credentials/facebook.html
-.. _How to get credentials for Instagram: https://agoras.dev/en/latest/credentials/instagram.html
-.. _How to get credentials for LinkedIn: https://agoras.dev/en/latest/credentials/linkedin.html
-.. _How to get credentials for Discord: https://agoras.dev/en/latest/credentials/discord.html
-.. _How to get credentials for YouTube: https://agoras.dev/en/latest/credentials/youtube.html
-.. _How to get credentials for TikTok: https://agoras.dev/en/latest/credentials/tiktok.html
-.. _How to get credentials for Threads: https://agoras.dev/en/latest/credentials/threads.html
-.. _How to get credentials for Telegram: https://agoras.dev/en/latest/credentials/telegram.html
-.. _How to get credentials for WhatsApp: https://agoras.dev/en/latest/credentials/whatsapp.html
-.. _How to get credentials for Google spreadsheets: https://agoras.dev/en/latest/credentials/google.html
+.. _How to get credentials for X: https://agoras.dev/docs/credentials/x/
+.. _How to get credentials for Facebook: https://agoras.dev/docs/credentials/facebook/
+.. _How to get credentials for Instagram: https://agoras.dev/docs/credentials/instagram/
+.. _How to get credentials for LinkedIn: https://agoras.dev/docs/credentials/linkedin/
+.. _How to get credentials for Discord: https://agoras.dev/docs/credentials/discord/
+.. _How to get credentials for YouTube: https://agoras.dev/docs/credentials/youtube/
+.. _How to get credentials for TikTok: https://agoras.dev/docs/credentials/tiktok/
+.. _How to get credentials for Threads: https://agoras.dev/docs/credentials/threads/
+.. _How to get credentials for Telegram: https://agoras.dev/docs/credentials/telegram/
+.. _How to get credentials for WhatsApp: https://agoras.dev/docs/credentials/whatsapp/
+.. _How to get credentials for Google spreadsheets: https://agoras.dev/docs/credentials/google/
 
 - `How to get credentials for X`_
 - `How to get credentials for Facebook`_
@@ -285,7 +289,8 @@ Release history
 
 .. _HISTORY: HISTORY.rst
 
-See HISTORY_ for details.
+See the `changelog`_ for recent release notes, or HISTORY_ for the full
+release history.
 
 License
 =======

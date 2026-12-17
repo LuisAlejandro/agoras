@@ -29,8 +29,8 @@
    :alt: Contributor License Agreement
 
 .. image:: https://readthedocs.org/projects/agoras/badge/?version=latest
-   :target: https://readthedocs.org/projects/agoras/?badge=latest
-   :alt: Read The Docs
+   :target: https://reference.agoras.dev
+   :alt: API Reference (Read the Docs)
 
 .. image:: https://img.shields.io/discord/1556678684063301682.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2
    :target: https://discord.gg/4UCXWhYEhR
@@ -40,7 +40,9 @@
 |
 
 .. _GitHub actions: https://github.com/LuisAlejandro/agoras-actions
-.. _full documentation: https://agoras.dev
+.. _full documentation: https://agoras.dev/docs/
+.. _API reference: https://reference.agoras.dev
+.. _changelog: https://agoras.dev/changelog/
 
 Current version: 3.0.1
 
@@ -50,4 +52,6 @@ popular social networks (X, Facebook, Instagram, LinkedIn, Discord, YouTube, Tik
 This repository stores the application. There's also `GitHub actions`_
 that you can incorporate into your workflows.
 
-For more information, please read the `full documentation`_.
+For more information, please read the `full documentation`_. For the internal
+Python API reference, see the `API reference`_; for release notes, see the
+`changelog`_.
