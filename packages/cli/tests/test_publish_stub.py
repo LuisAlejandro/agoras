@@ -98,5 +98,5 @@ def test_publish_listed_in_parent_help_with_pointer(capsys):
 
 def test_message_pins_literal_text():
     assert "removed in Agoras 3.0" in REMOVED_MESSAGE
-    assert "agoras.readthedocs.io/en/latest/migration/" in REMOVED_MESSAGE
+    assert "https://agoras.dev/docs/migration/" in REMOVED_MESSAGE
     assert "agoras <platform>" in REMOVED_MESSAGE

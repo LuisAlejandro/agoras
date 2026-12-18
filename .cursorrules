@@ -26,6 +26,15 @@ composer on 3456.
 - Tests + coverage (all packages): `./virtualenv/bin/tox -e coverage`
 - Run the CLI: `./virtualenv/bin/agoras --help` (entry point `agoras=agoras.cli.main:main`).
 
+## Documentation
+
+- User-facing documentation (installation, CLI usage, credentials, platform guides, changelog)
+  lives in `LuisAlejandro/agoras-website` under `content/docs/` and publishes to
+  https://agoras.dev/docs/.
+- `agoras/docs/` contains only the Sphinx API reference built from package docstrings,
+  published at https://reference.agoras.dev. Update docstrings for API changes; open a PR
+  against `LuisAlejandro/agoras-website` for user-facing behavior or CLI flag changes.
+
 ## Non-obvious gotchas
 
 - Do NOT run `pytest packages/` (or `pytest` from the repo root) across all packages at

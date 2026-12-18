@@ -45,6 +45,13 @@ setup(
     author="Luis Alejandro Martínez Faneyth",
     author_email="luis@luisalejandro.org",
     url="https://github.com/LuisAlejandro/agoras",
+    project_urls={
+        "Documentation": "https://agoras.dev/docs/",
+        "API Reference": "https://reference.agoras.dev",
+        "Changelog": "https://agoras.dev/changelog/",
+        "Source": "https://github.com/LuisAlejandro/agoras",
+        "Issues": "https://github.com/LuisAlejandro/agoras/issues",
+    },
     description="Agoras Social Media Manager",
     long_description=open("README.rst").read() if os.path.exists("README.rst") else "",
     long_description_content_type="text/x-rst",

@@ -42,6 +42,16 @@ Agoras could always use more documentation, whether as part of the
 official Agoras docs, in docstrings, or even on the web in blog posts,
 articles, and such.
 
+User-facing documentation (installation, CLI usage, credentials, platform
+guides, and the changelog) lives in the ``LuisAlejandro/agoras-website``
+repository under ``content/docs/`` and is published at https://agoras.dev/docs/.
+
+This repository's ``docs/`` directory contains only the Sphinx API reference
+built from package docstrings, published at https://reference.agoras.dev.
+When you add or change public API docstrings, update those docstrings in the
+package sources; when user-facing behavior or CLI flags change, open a pull
+request against ``LuisAlejandro/agoras-website`` as well.
+
 Suggest Features
 ~~~~~~~~~~~~~~~~
 
@@ -104,7 +114,7 @@ Agoras is five namespace packages under ``packages/`` (dependency order)::
 
 Put changes in ``packages/<pkg>/src/agoras/<pkg>/`` and tests in
 ``packages/<pkg>/tests/``. Do not import upward against that chain.
-More detail lives in the docs under ``docs/migration/``.
+More detail lives in the user documentation at https://agoras.dev/docs/migration/.
 
 Quality Checks
 --------------
@@ -136,7 +146,8 @@ Before you submit a pull request, check that it meets these guidelines:
 
 1. The pull request should include tests for behavior changes.
 2. If the pull request adds functionality, update the docs when user-facing
-   behavior changes.
+   behavior changes (user-facing docs live in ``LuisAlejandro/agoras-website``
+   under ``content/docs/``; update package docstrings for the API reference).
 3. Keep the scope focused and link related issues.
 4. Check https://github.com/LuisAlejandro/agoras/actions and make sure CI passes.
 

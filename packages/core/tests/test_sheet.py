@@ -540,13 +540,18 @@ async def test_schedulesheet_day_first_ambiguity_pinned():
         'Post text', 'http://link.com', '', '', '', '',
         '05-12-2026', '10', '',
     ])
-    with patch.object(sheet, 'read_all', new_callable=AsyncMock) as mock_read:
-        with patch.object(sheet, 'update_cell', new_callable=AsyncMock) as mock_update:
-            mock_read.return_value = [row_data]
-            posts = await sheet.process_scheduled_posts()
-            assert len(posts) == 1
-            assert posts[0]['_sheet_row'] == 1
-            mock_update.assert_not_called()
+    # The pinned DD-MM-YYYY reading must treat 05-12-2026 as 5 December
+    # (due at the pinned clock); month-first would parse 12 May and yield zero posts.
+    with patch('agoras.core.sheet.schedule.datetime') as mock_datetime:
+        mock_datetime.datetime.now.return_value = datetime.datetime(2026, 12, 5, 10, 0, 0)
+        mock_datetime.datetime.strptime.side_effect = datetime.datetime.strptime
+        with patch.object(sheet, 'read_all', new_callable=AsyncMock) as mock_read:
+            with patch.object(sheet, 'update_cell', new_callable=AsyncMock) as mock_update:
+                mock_read.return_value = [row_data]
+                posts = await sheet.process_scheduled_posts()
+                assert len(posts) == 1
+                assert posts[0]['_sheet_row'] == 1
+                mock_update.assert_not_called()
 
 
 @pytest.mark.asyncio

@@ -77,7 +77,7 @@ autodoc_mock_imports = [
 ]
 
 # Add any paths that contain templates here, relative to this directory.
-templates_path = ["_templates"]
+# templates_path = []
 
 # The suffix of source filenames.
 source_suffix = ".rst"
@@ -114,36 +114,9 @@ release = __version__
 
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
-#
-# User-facing guides stay on disk until cutover (issue 819). Exclude them so
-# this build reads only api.rst and api/*.rst and does not warn about
-# documents that are no longer in the toctree.
-exclude_patterns = [
-    "_build",
-    "authors.rst",
-    "content-files.rst",
-    "contents.rst",
-    "contributing.rst",
-    "discord.rst",
-    "facebook.rst",
-    "history.rst",
-    "instagram.rst",
-    "installation.rst",
-    "linkedin.rst",
-    "maintainer.rst",
-    "rss.rst",
-    "telegram.rst",
-    "threads.rst",
-    "tiktok.rst",
-    "usage.rst",
-    "whatsapp.rst",
-    "x.rst",
-    "youtube.rst",
-    "credentials/**",
-    "migration/**",
-    # docs/reference/*.rst are CLI parameter guides, not the API reference.
-    "reference/**",
-]
+# This build reads only index.rst, api.rst, and api/*.rst; user-facing guides
+# live in LuisAlejandro/agoras-website.
+exclude_patterns = ["_build"]
 
 # The reST default role (used for this markup: `text`) to use for all
 # documents.
