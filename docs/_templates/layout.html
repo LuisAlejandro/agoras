@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="{{ language or 'en' }}" data-content_root="{{ content_root }}">
+  <head>
+    <meta charset="{{ encoding }}" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {{- metatags }}
+    {%- block htmltitle %}
+    <title>{{ title|striptags|e }}{{ titlesuffix }}</title>
+    {%- endblock %}
+    {%- block css %}
+    {%- for css in css_files %}
+      {%- if css|attr("filename") %}
+    {{ css_tag(css) }}
+      {%- else %}
+    <link rel="stylesheet" href="{{ pathto(css, 1)|e }}" type="text/css" />
+      {%- endif %}
+    {%- endfor %}
+    {%- endblock %}
+    {%- block scripts %}
+    {%- for js in script_files %}
+    {{ js_tag(js) }}
+    {%- endfor %}
+    {%- endblock %}
+    {%- if pageurl %}
+    <link rel="canonical" href="{{ pageurl|e }}" />
+    {%- endif %}
+    {%- if favicon_url %}
+    <link rel="icon" href="{{ favicon_url|e }}" />
+    {%- endif %}
+    {%- block linktags %}
+    {%- if hasdoc('genindex') %}
+    <link rel="index" title="{{ _('Index') }}" href="{{ pathto('genindex') }}" />
+    {%- endif %}
+    {%- if hasdoc('search') %}
+    <link rel="search" title="{{ _('Search') }}" href="{{ pathto('search') }}" />
+    {%- endif %}
+    {%- if next %}
+    <link rel="next" title="{{ next.title|striptags|e }}" href="{{ next.link|e }}" />
+    {%- endif %}
+    {%- if prev %}
+    <link rel="prev" title="{{ prev.title|striptags|e }}" href="{{ prev.link|e }}" />
+    {%- endif %}
+    {%- endblock %}
+    {%- block extrahead %}{% endblock %}
+  </head>
+  <body>
+    {%- block header %}{% endblock %}
+    <div class="ed-page">
+      <header class="ed-header">
+        <div class="ed-wrap">
+          <div class="ed-strip ed-cap">
+            <span>Agoras — API reference</span>
+            <span>Python 3.10+ · GPL-3.0 · v{{ release }}</span>
+          </div>
+        </div>
+        <div class="ed-wrap ed-mast">
+          <div class="side">Internal Python API reference</div>
+          <a href="https://agoras.dev/" class="logo">Agoras<i>.</i></a>
+          <div class="side">Generated from package docstrings</div>
+        </div>
+        <nav class="ed-nav" aria-label="Primary">
+          <div class="ed-wrap in">
+            <a href="{{ pathto(root_doc)|e }}">API Reference</a>
+            <a href="https://agoras.dev/docs/" target="_blank" rel="noopener noreferrer">User docs<span class="sr-only"> (opens in a new tab)</span></a>
+            <a href="https://agoras.dev/changelog/" target="_blank" rel="noopener noreferrer">Changelog<span class="sr-only"> (opens in a new tab)</span></a>
+            <a href="https://github.com/LuisAlejandro/agoras" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+            <a href="https://pypi.org/project/agoras/" target="_blank" rel="noopener noreferrer">PyPI<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </nav>
+      </header>
+
+      <div class="ed-wrap ref-shell">
+        <aside class="ref-sidebar" aria-label="Reference navigation">
+          <form
+            class="ref-search"
+            action="{{ pathto('search') }}"
+            method="get"
+            role="search"
+          >
+            <label class="ed-cap" for="ref-q">Search the API</label>
+            <div class="ref-search-row">
+              <input
+                id="ref-q"
+                type="search"
+                name="q"
+                placeholder="Functions, classes…"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+                spellcheck="false"
+              />
+              <button type="submit">Go</button>
+            </div>
+          </form>
+
+          <nav class="ref-nav" aria-label="Reference pages">
+            <p class="ed-cap ref-nav-title">Reference</p>
+            {{ toctree(collapse=True) }}
+          </nav>
+
+          {% if toc %}
+          <nav class="ref-toc" aria-label="On this page">
+            <p class="ed-cap ref-nav-title">On this page</p>
+            {{ toc }}
+          </nav>
+          {% endif %}
+
+          <nav class="ref-meta-nav" aria-label="Indexes">
+            <a href="{{ pathto('genindex') }}">Index</a>
+            <a href="{{ pathto('py-modindex') }}">Module index</a>
+          </nav>
+        </aside>
+
+        <main id="content" class="ref-main">
+          <div class="body" role="main">
+            {% block body %}{% endblock %}
+          </div>
+          {% if prev or next %}
+          <nav class="ref-pager" aria-label="Previous and next pages">
+            {% if prev %}
+            <a class="ref-pager-prev" href="{{ prev.link|e }}">
+              <span class="ed-cap">Previous</span>
+              {{ prev.title }}
+            </a>
+            {% endif %}
+            {% if next %}
+            <a class="ref-pager-next" href="{{ next.link|e }}">
+              <span class="ed-cap">Next</span>
+              {{ next.title }}
+            </a>
+            {% endif %}
+          </nav>
+          {% endif %}
+        </main>
+      </div>
+
+      <footer class="ed-footer">
+        <div class="ed-wrap ed-footlinks">
+          <a href="https://agoras.dev/docs/" target="_blank" rel="noopener noreferrer">Docs</a>
+          <a href="https://agoras.dev/changelog/" target="_blank" rel="noopener noreferrer">Changelog<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="{{ pathto(root_doc)|e }}">API Reference</a>
+          <a href="https://github.com/LuisAlejandro/agoras" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://pypi.org/project/agoras/" target="_blank" rel="noopener noreferrer">PyPI<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://discord.gg/4UCXWhYEhR" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a href="https://github.com/LuisAlejandro/agoras/blob/develop/CONTRIBUTING.rst" target="_blank" rel="noopener noreferrer">Contributing</a>
+        </div>
+        <div class="ed-footmark" aria-hidden="true">Agoras<i>.</i></div>
+        <div class="ed-wrap ed-footlegal ed-cap">
+          <span>GPL-3.0-or-later — © 2022–2026 Agoras Developers</span>
+          <span>
+            Maintained by Luis Alejandro Martínez Faneyth{% if show_source and has_source and sourcename %} ·
+            <a href="{{ pathto('_sources/' + sourcename, true)|e }}" rel="nofollow">Page source</a>{% endif %}
+          </span>
+        </div>
+      </footer>
+    </div>
+    {%- block footer %}{% endblock %}
+  </body>
+</html>

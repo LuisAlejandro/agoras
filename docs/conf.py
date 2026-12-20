@@ -16,8 +16,6 @@
 import os
 import sys
 
-import alabaster
-
 # If extensions (or modules to document with autodoc) are in another
 # directory, add these directories to sys.path here. If the directory is
 # relative to the documentation root, use os.path.abspath to make it
@@ -43,8 +41,6 @@ for package_dir in package_src_dirs:
     if os.path.exists(package_path):
         sys.path.insert(0, package_path)
 
-# Import alabaster for theme
-
 # Import version and metadata from the common package
 try:
     from agoras.common.version import __description__, __version__
@@ -60,7 +56,7 @@ except ImportError as e:
 
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom ones.
-extensions = ["sphinx.ext.intersphinx", "sphinx.ext.autodoc", "sphinx.ext.viewcode", "alabaster"]
+extensions = ["sphinx.ext.intersphinx", "sphinx.ext.autodoc", "sphinx.ext.viewcode"]
 
 # Mock imports for dependencies that aren't needed for documentation
 # This speeds up builds and avoids installation issues on ReadTheDocs
@@ -77,7 +73,7 @@ autodoc_mock_imports = [
 ]
 
 # Add any paths that contain templates here, relative to this directory.
-# templates_path = []
+templates_path = ["_templates"]
 
 # The suffix of source filenames.
 source_suffix = ".rst"
@@ -148,40 +144,9 @@ pygments_style = "sphinx"
 
 # The theme to use for HTML and HTML Help pages.  See the documentation for
 # a list of builtin themes.
-html_theme = "alabaster"
+html_theme = "basic"
 
-# Theme options are theme-specific and customize the look and feel of a
-# theme further.  For a list of options available for each theme, see the
-# documentation.
-html_theme_options = {
-    "logo": "logo.svg",
-    "logo_name": False,
-    "logo_text_align": "center",
-    "description": __description__,
-    "github_user": "LuisAlejandro",
-    "github_repo": "agoras",
-    "travis_button": False,
-    "link": "#f2545b",
-    "link_hover": "#db4d58",
-    "show_powered_by": False,
-    "head_font_family": "Roboto, sans-serif",
-    "font_family": "Roboto, sans-serif",
-    "extra_nav_links": {
-        "User documentation": "https://agoras.dev/docs/",
-    },
-}
-
-html_sidebars = {
-    "**": [
-        "about.html",
-        "navigation.html",
-        "searchbox.html",
-        "donate.html",
-    ]
-}
 # Add any paths that contain custom themes here, relative to this directory.
-html_theme_path = [alabaster.get_path()]
-
 # The name for this set of Sphinx documents.  If None, it defaults to
 # "<project> v<release> documentation".
 html_title = "Agoras API Reference"
@@ -201,7 +166,7 @@ html_baseurl = "https://reference.agoras.dev/en/latest/"
 # The name of an image file (within the static path) to use as favicon
 # of the docs.  This file should be a Windows icon file (.ico) being
 # 16x16 or 32x32 pixels large.
-# html_favicon = None
+html_favicon = "_static/logo.svg"
 
 # Add any paths that contain custom static files (such as style sheets)
 # here, relative to this directory. They are copied after the builtin
@@ -222,50 +187,7 @@ html_css_files = [
 # html_use_smartypants = True
 
 # Custom sidebar templates, maps document names to template names.
-# html_sidebars = {}
-
-# If false, no module index is generated.
-# html_domain_indices = True
-
-# If false, no index is generated.
-# html_use_index = True
-
-# If true, the index is split into individual pages for each letter.
-# html_split_index = False
-
-# If true, links to the reST sources are added to the pages.
-# html_show_sourcelink = True
-
-# If true, "Created using Sphinx" is shown in the HTML footer.
-# Default is True.
-# html_show_sphinx = True
-
-# If true, "(C) Copyright ..." is shown in the HTML footer.
-# Default is True.
-# html_show_copyright = True
-
-# If true, an OpenSearch description file will be output, and all pages
-# will contain a <link> tag referring to it.  The value of this option
-# must be the base URL from which the finished HTML is served.
-# html_use_opensearch = ''
-
-# This is the file name suffix for HTML files (e.g. ".xhtml").
-# html_file_suffix = None
-
-# Output file base name for HTML help builder.
-htmlhelp_basename = "agorasdoc"
-
-
-# -- Options for LaTeX output ------------------------------------------
-
-latex_elements = {
-    # The paper size ('letterpaper' or 'a4paper').
-    # 'papersize': 'letterpaper',
-    # The font size ('10pt', '11pt' or '12pt').
-    # 'pointsize': '10pt',
-    # Additional stuff for the LaTeX preamble.
-    # 'preamble': '',
-}
+#
 
 # Grouping the document tree into LaTeX files. List of tuples
 # (source start file, target name, title, author, documentclass
