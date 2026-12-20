@@ -44,7 +44,7 @@
 .. _API reference: https://reference.agoras.dev
 .. _changelog: https://agoras.dev/changelog/
 
-Current version: 3.0.1
+Current version: 3.0.2
 
 Agoras is a python utility that helps publish and delete posts on the most
 popular social networks (X, Facebook, Instagram, LinkedIn, Discord, YouTube, TikTok, Threads, Telegram, and WhatsApp).
