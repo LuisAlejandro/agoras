@@ -2,11 +2,49 @@ Changelog
 ============
 
 
+3.0.2 (2026-12-20)
+------------
+
+Changed
+~~~~~~~~~~~~
+
+* Redesign documentation theme with self-hosted fonts. [Luis Alejandro Martínez Faneyth]
+
+* Reconfigure Sphinx for API reference only under reference.agoras.dev. [Luis Alejandro Martínez Faneyth]
+
+* Nudge Winston, not a retired Cursor automation, when a PR conflicts. [Luis Alejandro Martínez Faneyth]
+
+
+Fixed
+~~~~~~~~~~~~
+
+* Format publish_stub.py with ruff. [Luis Alejandro Martínez Faneyth]
+
+
+Removed
+~~~~~~~~~~~~
+
+* Remove migrated user docs and update links for agoras.dev / reference.agoras.dev split. [Luis Alejandro Martínez Faneyth]
+
+* Remove the retired maintenance workflows. [LuisAlejandro]
+
+
+Other
+~~~~~~~~~~~~
+
+* Test(core): pin clock in day-first schedule test. [Luis Alejandro Martínez Faneyth]
+
+* Ci(docs): build documentation on Python 3.13. [Luis Alejandro Martínez Faneyth]
+
+
 3.0.1 (2026-11-17)
 ------------
 
-* Conflict probe alpha. [Luis Alejandro Martínez Faneyth]
-* Conflict probe beta. [Luis Alejandro Martínez Faneyth]
+Added
+~~~~~~~~~~~~
+
+* Landing page for agoras.dev ahead of the documentation. [Luis Alejandro Martínez Faneyth]
+
 
 Other
 ~~~~~~~~~~~~

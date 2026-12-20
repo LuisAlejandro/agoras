@@ -45,7 +45,7 @@
 .. _changelog: https://agoras.dev/changelog/
 .. _migration guide: https://agoras.dev/docs/migration/
 
-Current version: 3.0.1
+Current version: 3.0.2
 
 .. note::
 
