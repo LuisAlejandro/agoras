@@ -66,14 +66,14 @@ setup(
     install_requires=[
         # From agoras-common
         'requests==2.34.2',
-        'urllib3>=2.8.0,<3',
+        'urllib3>=2.8.1,<3',
         # From agoras-media
         'filetype==1.2.0',
-        'opencv-python-headless==5.0.0.93',
-        'Pillow>=12.3.0',
+        'opencv-python-headless==5.1.0.95',
+        'Pillow>=13.0.0',
         # From agoras-core
         'gspread==6.2.1',
-        'google-auth==2.62.2',
+        'google-auth==2.63.7',
         # From agoras-platforms
         'tweepy==4.17.0',
         'python-facebook-api==0.24.0',
@@ -81,7 +81,7 @@ setup(
         'discord.py==2.7.1',
         'google-api-python-client==2.204.1',
         'google-auth-httplib2==0.4.2',
-        'authlib==1.9.8',
+        'authlib==1.9.12',
         'cryptography>=50.0.2',
         'python-telegram-bot>=22.8',
         # From agoras
