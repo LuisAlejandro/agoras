@@ -2,4 +2,4 @@
 agoras-common==3.0.2
 agoras-media==3.0.2
 gspread==6.2.1
-google-auth==2.62.2
+google-auth==2.63.7
