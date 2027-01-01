@@ -79,7 +79,7 @@ setup(
         'python-facebook-api==0.24.0',
         'linkedin-api-client==0.3.0',
         'discord.py==2.7.1',
-        'google-api-python-client==2.202.0',
+        'google-api-python-client==2.204.1',
         'google-auth-httplib2==0.4.2',
         'authlib==1.9.12',
         'cryptography>=50.0.2',
