@@ -69,8 +69,8 @@ setup(
         'urllib3>=2.8.0,<3',
         # From agoras-media
         'filetype==1.2.0',
-        'opencv-python-headless==5.0.0.93',
-        'Pillow>=12.3.0',
+        'opencv-python-headless==5.1.0.95',
+        'Pillow>=13.0.0',
         # From agoras-core
         'gspread==6.2.1',
         'google-auth==2.62.2',
