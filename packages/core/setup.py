@@ -39,7 +39,7 @@ setup(
         f'agoras-common=={version}',
         f'agoras-media=={version}',
         'gspread==6.2.1',
-        'google-auth==2.62.2',
+        'google-auth==2.63.7',
     ],
 
     classifiers=[
