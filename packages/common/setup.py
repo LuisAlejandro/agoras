@@ -35,7 +35,7 @@ setup(
     python_requires='>=3.10',
     install_requires=[
         'requests==2.34.2',
-        'urllib3>=2.8.0,<3',
+        'urllib3>=2.8.1,<3',
     ],
 
     classifiers=[
