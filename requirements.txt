@@ -5,7 +5,7 @@ filetype==1.2.0
 opencv-python-headless==5.1.0.95
 Pillow>=13.0.0
 gspread==6.2.1
-google-auth==2.62.2
+google-auth==2.63.7
 tweepy==4.17.0
 python-facebook-api==0.24.0
 linkedin-api-client==0.3.0
