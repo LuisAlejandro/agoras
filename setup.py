@@ -85,7 +85,7 @@ setup(
         'cryptography>=50.0.2',
         'python-telegram-bot>=22.8',
         # From agoras
-        'PyYAML==6.0.3',
+        'PyYAML==6.0.5',
     ],
 
     # CLI Entry point

@@ -15,4 +15,4 @@ google-auth-httplib2==0.4.2
 authlib==1.9.8
 cryptography>=50.0.2
 python-telegram-bot>=22.8
-PyYAML==6.0.3
+PyYAML==6.0.5
