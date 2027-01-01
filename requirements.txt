@@ -3,7 +3,7 @@ requests==2.34.2
 urllib3>=2.8.0,<3
 filetype==1.2.0
 opencv-python-headless==5.0.0.93
-Pillow>=12.3.0
+Pillow>=13.0.0
 gspread==6.2.1
 google-auth==2.62.2
 tweepy==4.17.0
